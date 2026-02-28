@@ -68,12 +68,4 @@ Groups complex items (e.g., payroll by date)
 Generates detailed Excel report with analysis
 
 
-============================================================
-RECONCILIATION SUMMARY
-============================================================
-Total Bank Transactions      : 245
-Total Accounting Entries     : 312
-Matched Transactions         : 213
-Match Rate (%)               : 86.94
-Reconciled Amount ($)        : 151,450.75
-============================================================
+
